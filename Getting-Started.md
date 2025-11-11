@@ -1,93 +1,89 @@
-# Getting Started with Melon 🍉
+# Getting Started
 
-Welcome! This guide will help you get up and running with Melon quickly.
+> **Template Instructions:** Replace placeholder text with your actual setup instructions.
+
+_Introductory paragraph about getting started with your project._
 
 ## 📦 Installation
 
 ### Prerequisites
 
-Before you begin, ensure you have:
-- [List any required dependencies]
-- [System requirements]
-- [Account requirements if needed]
+_List what users need before installing:_
+- Dependency 1
+- Dependency 2
+- System requirements
 
 ### Installation Steps
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/NateSpencerWx/melon.git
-   cd melon
-   ```
+**Step 1: [First step description]**
+```bash
+# Add your commands here
+```
 
-2. **Install dependencies**
-   ```bash
-   # Add installation commands here
-   ```
+**Step 2: [Second step description]**
+```bash
+# Add your commands here
+```
 
-3. **Configure settings**
-   - [Configuration step 1]
-   - [Configuration step 2]
+**Step 3: [Third step description]**
+- Configuration item 1
+- Configuration item 2
 
 ## 🚀 Quick Start
 
 ### Your First Task
 
-Here's a simple example to get you started:
+_Provide a simple example to get users started:_
 
 ```bash
-# Example command or usage
+# Example command
 ```
 
 ### Basic Usage
 
-1. **Step 1**: [First action to take]
-2. **Step 2**: [Second action]
-3. **Step 3**: [Third action]
+1. **Action 1**: Description
+2. **Action 2**: Description  
+3. **Action 3**: Description
 
 ## 📝 Configuration
 
 ### Essential Settings
 
-- **Setting 1**: Description and how to configure
-- **Setting 2**: Description and how to configure
-- **Setting 3**: Description and how to configure
+_Describe important configuration options:_
 
-### Configuration File
+- **Setting 1**: What it does and how to configure
+- **Setting 2**: What it does and how to configure
+
+### Configuration File Example
 
 ```yaml
-# Example configuration
-key: value
+# Add example configuration
 ```
 
 ## ✅ Verification
 
-To verify your installation is working correctly:
+_How to verify the installation works:_
 
 ```bash
 # Test command
 ```
 
-You should see:
+**Expected output:**
 ```
-# Expected output
+# What users should see
 ```
 
 ## 📚 Next Steps
 
-Now that you're set up, check out:
-
-- **[[Use Cases]]** - See practical examples and real-world applications
-- **[[Helpful Prompts]]** - Get started with ready-to-use prompts
-- **[[Tips & Best Practices]]** - Learn expert techniques
+- Check out [[Use Cases]] for examples
+- See [[Helpful Prompts]] for ready-to-use templates
+- Read [[Tips & Best Practices]] for expert guidance
 
 ## ❓ Need Help?
 
-If you run into issues:
-
-1. Check the [[Troubleshooting]] page
-2. [Submit an issue](https://github.com/NateSpencerWx/melon/issues/new)
-3. [Join the discussion](https://github.com/NateSpencerWx/melon/discussions)
+- See [[Troubleshooting]] for common issues
+- [Submit an issue](https://github.com/NateSpencerWx/melon/issues/new)
 
 ---
 
-← Back to [[Home]]
+← [[Home]]
