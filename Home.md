@@ -1,35 +1,37 @@
 # Welcome to the Melon Wiki! 🍉
 
-This wiki provides comprehensive documentation, helpful prompts, use cases, tips, and troubleshooting guidance for the Melon project.
+> **📝 Note:** This wiki is a template structure. Fill in each section with your own content!
+
+_Brief description of what this wiki provides goes here._
 
 ## 📚 Documentation
 
-Explore the following pages to get the most out of Melon:
+**Explore the following pages:**
 
-- **[[Getting Started]]** - Installation, setup, and your first steps
-- **[[Use Cases]]** - Real-world examples and practical applications
-- **[[Helpful Prompts]]** - Ready-to-use prompts for common tasks
-- **[[Tips & Best Practices]]** - Expert tips for optimal usage
-- **[[Troubleshooting]]** - Common issues and how to solve them
+- **[[Getting Started]]** - _Add installation, setup, and first steps_
+- **[[Use Cases]]** - _Add real-world examples and applications_
+- **[[Helpful Prompts]]** - _Add ready-to-use prompts for common tasks_
+- **[[Tips & Best Practices]]** - _Add expert tips for optimal usage_
+- **[[Troubleshooting]]** - _Add common issues and solutions_
 
 ## 🚀 Quick Links
 
-- [Report a Bug](https://github.com/NateSpencerWx/melon/issues/new) - Found an issue? Let us know!
+_Add important links here:_
+- [Report a Bug](https://github.com/NateSpencerWx/melon/issues/new)
 - [View Source Code](https://github.com/NateSpencerWx/melon)
 - [Discussions](https://github.com/NateSpencerWx/melon/discussions)
 
-## 💡 About Melon
+## 💡 About
 
-Melon is designed to help you accomplish tasks efficiently. Whether you're just getting started or looking for advanced techniques, this wiki has you covered.
+_Add a description of your project here._
 
 ## 🤝 Contributing
 
-This wiki is a community resource! Feel free to:
-- Add new use cases and examples
-- Share helpful prompts that work well
-- Contribute tips and tricks you've discovered
-- Improve existing documentation
+_Encourage contributions:_
+- Add use cases
+- Share prompts
+- Improve docs
 
 ---
 
-**Ready to get started?** Check out the [[Getting Started]] guide!
+**Ready to get started?** Check out [[Getting Started]]!
